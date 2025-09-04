@@ -1,0 +1,1 @@
+na moment obecny aby zmienic klase sale lub nauczyciela musisz manualnie zmienic parametr kns w pliku planozłodziej.py
