@@ -1,0 +1,1 @@
+narazie niema jeszcze żadnego prostego sposobu ale jest w planach
